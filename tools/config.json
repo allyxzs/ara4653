@@ -1,0 +1,33 @@
+{
+ "n": 4653,
+ "name": "DIY Home Automation Guide",
+ "function": "Interactive diy home automation guide with educational guidance, myths and truths and FAQs",
+ "palette": "#219ebc",
+ "layout": "stack",
+ "port": 46530,
+ "defaults": [
+  12.0,
+  3.0,
+  1.0,
+  6.0
+ ],
+ "result": [
+  9.0,
+  1.5,
+  9.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (home automation projects)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"44\" width=\"64\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\"/><path d=\"M20 48 L60 18 L100 48\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"68\" r=\"9\" fill=\"#219ebc\"/><path d=\"M60 77 v8\" stroke=\"#219ebc\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
