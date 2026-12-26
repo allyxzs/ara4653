@@ -1,0 +1,10 @@
+name: ara4653
+version: 0.1.0
+authors:
+  - allyxzs
+description: "DIY Home Automation Guide — Interactive diy home automation guide with educational guidance, myths and truths and FAQs (ARA 4653, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4653:
+    main: src/main.cr
